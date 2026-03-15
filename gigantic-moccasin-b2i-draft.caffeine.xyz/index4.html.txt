@@ -1,0 +1,88 @@
+Uri: https://cdn.caffeine.ai/scripts/draft-script.js
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\scripts\draft-script.js
+Content Type: text/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jDOjw.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\cormorantgaramond\v21\co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd58jDOjw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5rDDOjw.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\cormorantgaramond\v21\co3smX5slCNuHLi8bLeY9MK7whWMhyjYrGFEsdtdc62E6zd5rDDOjw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_iE9GnM.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\cormorantgaramond\v21\co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_iE9GnM.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_qE6GnM.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\cormorantgaramond\v21\co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_qE6GnM.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06GnM.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\cormorantgaramond\v21\co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_s06GnM.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_v86GnM.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\cormorantgaramond\v21\co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_v86GnM.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/crimsontext/v19/wlp2gwHKFkZgtmSR3NB0oRJvaA.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\crimsontext\v19\wlp2gwHKFkZgtmSR3NB0oRJvaA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/crimsontext/v19/wlpogwHKFkZgtmSR3NB0oRJfaghW.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\crimsontext\v19\wlpogwHKFkZgtmSR3NB0oRJfaghW.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/crimsontext/v19/wlppgwHKFkZgtmSR3NB0oRJXsCx2Cw.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\crimsontext\v19\wlppgwHKFkZgtmSR3NB0oRJXsCx2Cw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/playfairdisplay/v40/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtY.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\playfairdisplay\v40\nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtY.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQ.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\playfairdisplay\v40\nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvUDQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\playfairdisplay\v40\nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKebukDQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\s\playfairdisplay\v40\nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKeiukDQ.ttf
+Content Type: font/ttf
+
+Uri: https://gigantic-moccasin-b2i-draft.caffeine.xyz/
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\index.htm
+Content Type: text/html
+
+Uri: https://gigantic-moccasin-b2i-draft.caffeine.xyz/assets/fonts/CrimsonPro-Italic-VariableFont_wght.woff2
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\assets\fonts\CrimsonPro-Italic-VariableFont_wght.woff2.html
+Content Type: text/html
+
+Uri: https://gigantic-moccasin-b2i-draft.caffeine.xyz/assets/fonts/CrimsonPro-VariableFont_wght.woff2
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\assets\fonts\CrimsonPro-VariableFont_wght.woff2.html
+Content Type: text/html
+
+Uri: https://gigantic-moccasin-b2i-draft.caffeine.xyz/assets/fonts/PlayfairDisplay-Italic-VariableFont_wght.woff2
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\assets\fonts\PlayfairDisplay-Italic-VariableFont_wght.woff2.html
+Content Type: text/html
+
+Uri: https://gigantic-moccasin-b2i-draft.caffeine.xyz/assets/fonts/PlayfairDisplay-VariableFont_wght.woff2
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\assets\fonts\PlayfairDisplay-VariableFont_wght.woff2.html
+Content Type: text/html
+
+Uri: https://gigantic-moccasin-b2i-draft.caffeine.xyz/assets/index-BNYP8JQV.css
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\assets\index-BNYP8JQV.css
+Content Type: text/css
+
+Uri: https://gigantic-moccasin-b2i-draft.caffeine.xyz/assets/index-CB-_I_gi.js
+File Name: C:\Downloaded Web Sites\gigantic-moccasin-b2i-draft.caffeine.xyz\assets\index-CB-_I_gi.js
+Content Type: application/javascript
+
